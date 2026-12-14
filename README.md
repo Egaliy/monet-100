@@ -2,7 +2,7 @@
 
 [**100yearsmonet.com**](https://100yearsmonet.com) is a 3D gallery for the 100th anniversary of Claude Monet's death. You walk on water down a long hall past his paintings and end up in a round room with the Water Lilies. It got [Site of the Day on Awwwards](https://www.awwwards.com/sites/monet-100) on 6 December 2026 with a score of 7.26.
 
-I'm [Egor Galiy](https://egor.digital), a design engineer. I made the concept, the 3D scene, the design and the front-end of this site alone. This repository holds the Blender Python pipeline that builds the gallery, the scene data it hands to the browser, and renders of the lighting states.
+I'm [Egor Galiy](https://egor.digital), a design engineer. I made the concept, the 3D scene, the design and the front-end of this site alone. The site is published by the studio [übernatural](https://ubernatural.io/), and the Awwwards entry credits both. This repository holds the Blender Python pipeline that builds the gallery, the scene data it hands to the browser, and renders of the lighting states.
 
 ![Monet 100 in the browser](https://egor.digital/assets/blog/monet-100/final.webp)
 
