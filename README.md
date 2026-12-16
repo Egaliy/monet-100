@@ -1,14 +1,14 @@
-# Monet 100: a WebGL 3D gallery built by one design engineer
+# Monet 100: the Blender Python pipeline behind a WebGL gallery
 
 [**100yearsmonet.com**](https://100yearsmonet.com) is a 3D gallery for the 100th anniversary of Claude Monet's death. You walk on water down a long hall past his paintings and end up in a round room with the Water Lilies. It got [Site of the Day on Awwwards](https://www.awwwards.com/sites/monet-100) on 6 December 2026 with a score of 7.26.
 
-I'm [Egor Galiy](https://egor.digital), a design engineer. I made the concept, the 3D scene, the design and the front-end of this site alone. The site is published by the studio [übernatural](https://ubernatural.io/), and the Awwwards entry credits both. This repository holds the Blender Python pipeline that builds the gallery, the scene data it hands to the browser, and renders of the lighting states.
+I'm [Egor Galiy](https://egor.digital), a design engineer. Monet 100 is a studio project with [übernatural](https://ubernatural.io/), and the Awwwards entry credits the studio and me. My part was the concept, the 3D scene, the design and the front-end. Animorio wrote an [independent breakdown](https://animorio.com/en/journal/monet-100-how-its-made/) of how it was made. This repository holds the Blender Python pipeline that builds the gallery, the scene data it hands to the browser, and renders of the lighting states.
 
 ![Monet 100 in the browser](https://egor.digital/assets/blog/monet-100/final.webp)
 
 ## Why a pipeline instead of a hand-made model
 
-The gallery is never modelled by hand. Python scripts build it in Blender from the floor plan, bake the light and export one glTF file. When a room looked wrong in the browser, I changed a number in the script and rebuilt the whole scene in one run. That loop is the reason one person could take the site from a concept render to an Awwwards Site of the Day.
+The gallery is never modelled by hand. Python scripts build it in Blender from the floor plan, bake the light and export one glTF file. When a room looked wrong in the browser, I changed a number in the script and rebuilt the whole scene in one run. That loop let me take the site from a concept render to an Awwwards Site of the Day without a separate 3D team.
 
 | Concept render | First build in the browser | Live site |
 |---|---|---|
